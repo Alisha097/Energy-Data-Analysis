@@ -27,13 +27,10 @@ This project explores energy data using REST APIs to retrieve data programmatica
 
 ```text
 energy-data-analysis-and-visualisation/
-├── data/
-├── notebooks/
-│   └── energy_analysis.ipynb
+│ energy_analysis.ipynb
 ├── dashboard/
 │   ├── energy_dashboard.pbix
 │   └── dashboard_screenshot.png
-├── requirements.txt
 └── README.md
 ```
 
@@ -42,6 +39,7 @@ energy-data-analysis-and-visualisation/
 Energy data was collected using REST APIs and processed using Python.
 
 The analysis involved:
+
 - API data extraction.
 - Data cleaning and preprocessing.
 - Exploratory data analysis.
@@ -52,7 +50,5 @@ The analysis involved:
 
 An interactive Power BI dashboard was developed to present the findings and allow users to explore the energy data.
 
-![Energy Dashboard](dashboard/dashboard_screenshot.png
 
 
-MSc Data Sci
