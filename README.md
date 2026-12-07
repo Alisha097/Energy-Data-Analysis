@@ -52,13 +52,7 @@ The analysis involved:
 
 An interactive Power BI dashboard was developed to present the findings and allow users to explore the energy data.
 
-![Energy Dashboard](dashboard/dashboard_screenshot.png)
+![Energy Dashboard](dashboard/dashboard_screenshot.png
 
 
-## Key Findings
-
-
-
-
-
-MSc Data Science Student
+MSc Data Sci
